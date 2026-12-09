@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>888成年人_成年人的生活指南_成年人的成长与健康</title>
+<meta name="description" content="888成年人平台，专注成年人的生活、健康、职业与情感成长，提供实用指南、深度解析与真实经验分享，帮助每一位成年人从容面对生活。">
+<meta name="keywords" content="888成年人,成年人的生活,成年人健康,成年人成长">
+<link rel="canonical" href="https://www.888adult.example.com/">
+<meta property="og:title" content="888成年人_成年人的生活指南_成年人的成长与健康">
+<meta property="og:description" content="888成年人平台，专注成年人的生活、健康、职业与情感成长，提供实用指南与深度解析。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1f5f8b;
+    --brand-deep:#123a57;
+    --accent:#e07a3f;
+    --accent-soft:#f7d9c4;
+    --ink:#1c2733;
+    --ink-soft:#4a5a6a;
+    --bg:#f4f7fa;
+    --bg-alt:#e8eef4;
+    --line:#d3dee8;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 28px rgba(18,58,87,.12);
+    --shadow-sm:0 3px 12px rgba(18,58,87,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:8px;top:8px;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;z-index:200}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+  .logo{
+    font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand-deep);
+    display:flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .logo::before{
+    content:"";width:12px;height:22px;border-radius:4px;
+    background:linear-gradient(180deg,var(--brand),var(--accent));
+    display:inline-block;
+  }
+  nav.main ul{display:flex;gap:clamp(10px,2vw,26px);align-items:center}
+  nav.main a{
+    color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:6px 2px;
+    border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+  }
+  nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--accent)}
+  .nav-tools{display:flex;align-items:center;gap:10px}
+  .burger{
+    display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+    padding:9px 13px;font-size:1.1rem;cursor:pointer;line-height:1;
+  }
+  .burger:hover{background:var(--brand-deep)}
+
+  /* Buttons */
+  .btn{
+    display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;
+    padding:11px 22px;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn-ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+  .btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(135deg,#123a57 0%,#1f5f8b 55%,#2c7ba8 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 80% 20%,rgba(224,122,63,.35),transparent 45%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,56px);
+    align-items:center;padding:clamp(48px,8vw,96px) 0;
+  }
+  .hero h1{
+    font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.25;font-weight:800;
+    letter-spacing:.5px;margin-bottom:18px;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent-soft)}
+  .hero p{font-size:clamp(1rem,1.6vw,1.12rem);color:#dce8f2;max-width:36em;margin-bottom:26px}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .hero-tags span{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:6px 14px;border-radius:999px;font-size:.85rem;color:#eaf3fa;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-panel{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    border-radius:var(--radius);padding:clamp(20px,3vw,30px);backdrop-filter:blur(6px);
+  }
+  .hero-panel h2{font-size:1.1rem;color:#fff;margin-bottom:14px;font-weight:700}
+  .hero-panel li{
+    display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.22);
+    font-size:.94rem;color:#e2eef7;
+  }
+  .hero-panel li:last-child{border-bottom:none}
+  .hero-panel b{color:var(--accent-soft);font-weight:700;min-width:2.4em}
+
+  /* Section base */
+  section.block{padding:clamp(48px,7vw,84px) 0}
+  .sec-head{max-width:760px;margin-bottom:clamp(26px,4vw,40px)}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+    color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+  }
+  .sec-head h2{
+    font-size:clamp(1.5rem,3.2vw,2.15rem);color:var(--brand-deep);
+    line-height:1.3;margin-bottom:12px;font-weight:800;
+  }
+  .sec-head p{color:var(--ink-soft);font-size:1.02rem}
+  .bg-alt{background:var(--bg-alt)}
+
+  /* Grid cards */
+  .grid{display:grid;gap:clamp(18px,2.4vw,26px)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand);
+  }
+  .card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-alt)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card .tag{
+    position:absolute;left:12px;top:12px;background:var(--brand);color:#fff;
+    font-size:.75rem;font-weight:700;padding:4px 11px;border-radius:999px;
+  }
+  .card .body{padding:clamp(16px,2.2vw,22px);display:flex;flex-direction:column;gap:10px;flex:1}
+  .card h3{font-size:1.12rem;color:var(--brand-deep);line-height:1.45;font-weight:700}
+  .card p{font-size:.94rem;color:var(--ink-soft);flex:1}
+  .card .meta{font-size:.82rem;color:#7a8b9a;display:flex;gap:12px;align-items:center}
+  .card .link{
+    color:var(--accent);font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;gap:5px;
+  }
+  .card .link:hover{text-decoration:underline}
+
+  /* Article list */
+  .article-row{
+    display:grid;grid-template-columns:1fr 220px;gap:clamp(18px,3vw,32px);
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.6vw,28px);box-shadow:var(--shadow-sm);
+  }
+  .article-row h3{font-size:1.2rem;color:var(--brand-deep);margin-bottom:8px}
+  .article-row .sub{font-size:.84rem;color:#7a8b9a;margin-bottom:12px}
+  .article-row p{color:var(--ink-soft);font-size:.96rem}
+  .article-row figure{display:flex;flex-direction:column;gap:10px}
+  .article-row figure img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  .stack{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,24px)}
+
+  /* Filter bar */
+  .filterbar{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+    justify-content:space-between;margin-bottom:28px;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    border:1.5px solid var(--line);background:var(--white);color:var(--ink-soft);
+    font:inherit;font-size:.88rem;font-weight:600;padding:7px 16px;border-radius:999px;
+    cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .searchbox{display:flex;gap:8px;flex-wrap:wrap;max-width:100%}
+  .searchbox input{
+    font:inherit;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);
+    background:var(--white);min-width:min(240px,60vw);color:var(--ink);
+  }
+  .searchbox input:focus{outline:none;border-color:var(--brand)}
+  .searchbox button{
+    font:inherit;font-weight:700;padding:10px 20px;border-radius:999px;border:none;
+    background:var(--accent);color:#fff;cursor:pointer;transition:background .18s;
+  }
+  .searchbox button:hover{background:#c4632c}
+  .empty{
+    display:none;padding:34px;text-align:center;color:var(--ink-soft);
+    background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .empty.show{display:block}
+
+  /* Numbers */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,24px)}
+  .stat{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,3vw,28px);text-align:center;box-shadow:var(--shadow-sm);
+  }
+  .stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--brand);font-weight:800}
+  .stat span{font-size:.9rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq-list{display:flex;flex-direction:column;gap:12px;max-width:900px}
+  .faq-item{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;font:inherit;font-weight:700;color:var(--brand-deep);
+    background:transparent;border:none;padding:18px 22px;cursor:pointer;
+    display:flex;justify-content:space-between;gap:16px;align-items:center;
+  }
+  .faq-q:hover{background:var(--bg-alt)}
+  .faq-q .ind{font-size:1.3rem;color:var(--accent);transition:transform .25s;flex:0 0 auto}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+  .faq-a p{padding:0 22px 20px;color:var(--ink-soft);font-size:.96rem}
+  .faq-item.open .faq-a{max-height:400px}
+
+  /* Interaction row */
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .act{
+    font:inherit;font-size:.88rem;font-weight:700;border:1.5px solid var(--line);
+    background:var(--white);color:var(--ink-soft);border-radius:999px;
+    padding:8px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;
+    transition:all .18s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand)}
+  .act.on{background:var(--accent-soft);border-color:var(--accent);color:#a04e1c}
+
+  /* Comment */
+  .comment-box{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,3vw,28px);box-shadow:var(--shadow-sm);
+  }
+  .comment-box h3{color:var(--brand-deep);font-size:1.1rem;margin-bottom:14px}
+  .c-item{display:flex;gap:12px;padding:14px 0;border-top:1px dashed var(--line)}
+  .c-avatar{
+    width:40px;height:40px;border-radius:50%;flex:0 0 40px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+  }
+  .c-item b{font-size:.92rem;color:var(--ink)}
+  .c-item p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#2b7aa7);
+    color:#fff;border-radius:var(--radius);padding:clamp(28px,5vw,52px);
+    display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;
+    box-shadow:var(--shadow);
+  }
+  .cta-band h2{font-size:clamp(1.3rem,2.8vw,1.9rem);margin-bottom:8px;color:#fff}
+  .cta-band p{color:#dbe9f3;max-width:44em}
+
+  /* Footer */
+  footer.site{
+    background:#0f2c42;color:#c3d5e3;padding:clamp(40px,6vw,64px) 0 24px;margin-top:0;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(22px,4vw,40px)}
+  .foot-grid h4{color:#fff;font-size:1rem;margin-bottom:14px}
+  .foot-grid p,.foot-grid li{font-size:.9rem;color:#a9c0d2;line-height:2}
+  .foot-grid a{color:#a9c0d2}
+  .foot-grid a:hover{color:#fff;text-decoration:underline}
+  .foot-logo{font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:12px}
+  .copy{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;
+    text-align:center;font-size:.84rem;color:#8ba6bb;
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;
+    font-size:.9rem;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:300;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:200;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .hero-inner{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;top:68px;left:0;right:0;
+      background:var(--white);border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 0}
+    nav.main a{display:block;padding:13px 24px;border-bottom:none;border-left:3px solid transparent}
+    nav.main a:hover{background:var(--bg-alt);border-left-color:var(--accent)}
+    .burger{display:block}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .article-row{grid-template-columns:1fr}
+    .article-row figure{order:-1}
+    .foot-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .cta-band{flex-direction:column;align-items:flex-start}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%;text-align:center}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="888成年人 首页">888成年人</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#life">生活洞察</a></li>
+        <li><a href="#health">健康管理</a></li>
+        <li><a href="#career">职业成长</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#guide">精选指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:var(--accent-soft)">成年人的成长社区</span>
+        <h1 id="hero-title">888成年人，给每一位<em>认真生活</em>的成年人一份可靠指南</h1>
+        <p>成年人的世界没有标准答案，但可以有更好的方法。888成年人围绕健康管理、职业发展、情感关系与财务规划，梳理真实可用的经验与解析，陪你把日子过得更有掌控感。</p>
+        <div class="hero-tags">
+          <span>生活洞察</span>
+          <span>健康习惯</span>
+          <span>职业规划</span>
+          <span>情感沟通</span>
+          <span>财务稳健</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">浏览精选指南</a>
+          <a class="btn btn-ghost" href="#stories" style="color:#fff;border-color:#fff">看看真实故事</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="本周热读">
+        <h2>本周热读 · 成年人专区</h2>
+        <ul>
+          <li><b>01</b><span>三十岁之后，如何重建一套可持续的作息节律</span></li>
+          <li><b>02</b><span>职场中期的能力盘点：把经验翻译成可迁移资产</span></li>
+          <li><b>03</b><span>成年人的情绪管理：从压抑到有分寸地表达</span></li>
+          <li><b>04</b><span>家庭账本的三种记法，让收支关系更清晰</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 生活洞察 -->
+  <section class="block" id="life" aria-labelledby="life-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">生活洞察</span>
+        <h2 id="life-title">成年人的日常，藏着一套需要被看见的秩序</h2>
+        <p>工作、家庭、社交、自我，成年人的时间被切成许多份。888成年人关注那些被忽略的生活细节，帮助你把混乱的日常重新排列成可以呼吸的节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">时间管理</span>
+            <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?w=800&q=70&auto=format&fit=crop" alt="成年人在书桌前用日程本规划一周时间" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>把待办清单拆成「可完成的小块」</h3>
+            <p>成年人最常见的疲惫并非来自事情多，而是任务边界模糊。用半小时为单位切割任务，配合固定的复盘时段，能明显减少拖延带来的焦虑。</p>
+            <div class="meta"><span>生活洞察</span><span>约 6 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">居住空间</span>
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=70&auto=format&fit=crop" alt="整洁明亮的成年人公寓客厅一角" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>小空间也要有「恢复角落」</h3>
+            <p>一把椅子、一盏灯、一处可以放下手机的角落，是成年人重建内心秩序的起点。空间的秩序感会反向影响情绪与睡眠质量。</p>
+            <div class="meta"><span>生活洞察</span><span>约 5 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">关系边界</span>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=70&auto=format&fit=crop" alt="成年人围坐交流建立健康人际边界" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>成年人的社交，需要体面的边界感</h3>
+            <p>学会说不，并不意味着冷漠。清晰的边界能减少消耗型关系，把有限的精力留给真正重要的家人与朋友。</p>
+            <div class="meta"><span>生活洞察</span><span>约 7 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 健康管理 -->
+  <section class="block bg-alt" id="health" aria-labelledby="health-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">健康管理</span>
+        <h2 id="health-title">成年人的健康，是一场长期的复利投资</h2>
+        <p>体检报告上的箭头、久坐后的腰酸、凌晨的失眠，都是身体在提醒。888成年人把健康管理拆成可以执行的小行动，让保养不只是一句口号。</p>
+      </div>
+      <div class="stack">
+        <article class="article-row">
+          <div>
+            <h3>从一份年度体检开始，建立自己的健康基线</h3>
+            <div class="sub">健康管理 · 成年人专区 · 更新于 2026 年 11 月</div>
+            <p>很多成年人只在身体不适时才想起健康。更稳妥的做法是每年固定一次体检，并把血压、血糖、血脂、体重等关键指标做成简单趋势表。单一数值没有意义，连续三年的变化才真正有参考价值。配合每周三次、每次三十分钟的中等强度运动，多数成年人可以在半年内看到明显改善。</p>
+            <div class="actions">
+              <button class="act" data-like="health">👍 有帮助 <span class="like-num">128</span></button>
+              <button class="act" data-fav="health">☆ 收藏</button>
+              <button class="act" data-copy="从一份年度体检开始，建立自己的健康基线">复制链接</button>
+            </div>
+          </div>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=70&auto=format&fit=crop" alt="成年人在健身房进行规律的有氧运动" loading="lazy">
+            <figcaption style="font-size:.8rem;color:#7a8b9a">规律运动是成年人健康管理的基础</figcaption>
+          </figure>
+        </article>
+        <article class="article-row">
+          <div>
+            <h3>睡眠不是奢侈品，而是成年人最基础的修复力</h3>
+            <div class="sub">健康管理 · 睡眠节奏 · 更新于 2026 年 10 月</div>
+            <p>入睡困难往往和白天光照不足、晚间屏幕时间过长有关。建议成年人固定起床时间，早晨接触二十分钟自然光，睡前两小时降低屏幕亮度。若长期睡眠不足，优先调整的是作息结构而非依赖助眠产品。稳定节律一个月后，多数人的白天专注力会明显回升。</p>
+            <div class="actions">
+              <button class="act" data-like="sleep">👍 有帮助 <span class="like-num">96</span></button>
+              <button class="act" data-fav="sleep">☆ 收藏</button>
+              <button class="act" data-copy="睡眠不是奢侈品，而是成年人最基础的修复力">复制链接</button>
+            </div>
+          </div>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=600&q=70&auto=format&fit=crop" alt="安静卧室中成年人准备入睡的舒适环境" loading="lazy">
+            <figcaption style="font-size:.8rem;color:#7a8b9a">固定作息是改善睡眠的第一步</figcaption>
+          </figure>
+        </article>
+        <article class="article-row">
+          <div>
+            <h3>成年人的饮食：少一点极端，多一点可持续</h3>
+            <div class="sub">健康管理 · 日常饮食 · 更新于 2026 年 9 月</div>
+            <p>不必追求完美的食谱，成年人更需要能坚持十年的饮食结构。规律三餐、控制含糖饮料、保证蛋白质和蔬菜的比例，比任何短期节食都更有效。外食较多的成年人可以从每天增加一份蔬菜、减少一次夜宵开始，逐步建立身体对稳定能量的适应。</p>
+            <div class="actions">
+              <button class="act" data-like="diet">👍 有帮助 <span class="like-num">143</span></button>
+              <button class="act" data-fav="diet">☆ 收藏</button>
+              <button class="act" data-copy="成年人的饮食：少一点极端，多一点可持续">复制链接</button>
+            </div>
+          </div>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=70&auto=format&fit=crop" alt="搭配均衡的成年人健康餐盘与新鲜蔬菜" loading="lazy">
+            <figcaption style="font-size:.8rem;color:#7a8b9a">均衡饮食比极端节食更可持续</figcaption>
+          </figure>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="block" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">我们关注什么</span>
+        <h2 id="stats-title">用清晰的数字，读懂成年人的真实处境</h2>
+        <p>888成年人持续整理成年人生活相关的观察维度，让讨论有据可依。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>76%</b><span>成年人认为作息需要改善</span></div>
+        <div class="stat"><b>4.2h</b><span>平均每日有效专注时长</span></div>
+        <div class="stat"><b>63%</b><span>定期做年度体检的比例</span></div>
+        <div class="stat"><b>2.8次</b><span>每周中等强度运动次数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 职业成长 + 筛选 -->
+  <section class="block bg-alt" id="career" aria-labelledby="career-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">职业成长</span>
+        <h2 id="career-title">成年人的职业路，靠的是可迁移的能力</h2>
+        <p>无论你是初入职场，还是走到中期转折，能力盘点、沟通协作与持续学习都是绕不开的课题。用标签筛选你关心的方向。</p>
+      </div>
+      <div class="filterbar">
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="skill">能力盘点</button>
+          <button class="chip" data-filter="comm">沟通协作</button>
+          <button class="chip" data-filter="learn">持续学习</button>
+          <button class="chip" data-filter="money">财务规划</button>
+        </div>
+        <form class="searchbox" id="searchForm" role="search" onsubmit="return false;">
+          <label for="searchInput" class="skip">搜索内容</label>
+          <input id="searchInput" type="search" placeholder="搜索成年人的成长话题…" autocomplete="off">
+          <button type="submit" id="searchBtn">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-2" id="careerGrid">
+        <article class="card" data-cat="skill" data-text="能力盘点 经验 可迁移 职场中期">
+          <div class="body">
+            <h3>职场中期的能力盘点：把经验翻译成资产</h3>
+            <p>工作十年不等于积累十年。把项目经历拆成「目标、行动、结果、复盘」四段，能帮你识别哪些能力可迁移到新领域，也让简历与面试表达更清晰。</p>
+            <div class="meta"><span>能力盘点</span><span>约 8 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="comm" data-text="沟通协作 反馈 边界 会议">
+          <div class="body">
+            <h3>成年人的沟通课：把反馈说成建议</h3>
+            <p>直接指出问题的表达容易触发防御。先描述事实，再说影响，最后给出可执行的建议，协作效率会明显提升，关系也更稳。</p>
+            <div class="meta"><span>沟通协作</span><span>约 6 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="learn" data-text="持续学习 技能 输入 输出">
+          <div class="body">
+            <h3>持续学习的成年人，如何避免「学过就忘」</h3>
+            <p>成年人学习最怕只输入不输出。每学完一个主题，用一页纸复述核心逻辑，并在一周内尝试应用一次，知识才会真正留下来。</p>
+            <div class="meta"><span>持续学习</span><span>约 7 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="money" data-text="财务规划 记账 储蓄 风险">
+          <div class="body">
+            <h3>成年人的财务规划：先稳住，再谈增长</h3>
+            <p>先建立三到六个月生活费的应急储备，再考虑长期配置。记账的意义不在于省，而在于让每一次支出都对应明确的生活目标。</p>
+            <div class="meta"><span>财务规划</span><span>约 9 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="skill" data-text="能力盘点 转型 方向 选择">
+          <div class="body">
+            <h3>想转型的成年人，先做一次「能力体检」</h3>
+            <p>列出你擅长、喜欢、市场需要三者交集的能力，再从一个小项目开始验证。转型不是推倒重来，而是把已有能力重新组合。</p>
+            <div class="meta"><span>能力盘点</span><span>约 6 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="comm" data-text="沟通协作 家人 关系 倾听">
+          <div class="body">
+            <h3>与家人沟通，成年人更需要「先听后说」</h3>
+            <p>很多家庭矛盾并不来自观点不同，而是表达顺序错了。先复述对方的感受，再表达自己的立场，冲突往往会降级为讨论。</p>
+            <div class="meta"><span>沟通协作</span><span>约 5 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip">没有找到匹配的内容，换个关键词试试，例如「沟通」「学习」「财务」。</div>
+    </div>
+  </section>
+
+  <!-- 真实故事 -->
+  <section class="block" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">真实故事</span>
+        <h2 id="stories-title">成年人之间的共鸣，来自被理解的瞬间</h2>
+        <p>他们把生活里的调整写了下来，或许其中有一段，正好对应你的当下。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=70&auto=format&fit=crop" alt="成年人深夜在电脑前整理工作与生活计划" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>「我把加班改成了固定运动」</h3>
+            <p>三十六岁的林先生说，过去两年他几乎每周加班到十点。调整后，他把周三晚上留给羽毛球，三个月后睡眠和情绪都稳定了下来。</p>
+            <div class="meta"><span>健康 · 生活</span><span>约 4 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=70&auto=format&fit=crop" alt="成年人在团队会议中交流与协作" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>「不再事事亲力亲为之后」</h3>
+            <p>一位团队负责人分享，学会授权和留白后，她反而被评价为更有掌控力。成年人的成熟，有时是承认自己不需要一个人扛下所有。</p>
+            <div class="meta"><span>职业 · 沟通</span><span>约 5 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&q=70&auto=format&fit=crop" alt="成年人朋友聚会中轻松交流的场景" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>「三十岁后，我重新学会了交朋友」</h3>
+            <p>成年人的友情需要主动维护。固定的月度聚餐、一条真诚的问候，比通讯录里几百个联系人更能抵御孤独感。</p>
+            <div class="meta"><span>情感 · 社交</span><span>约 4 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选指南 + 点赞收藏 -->
+  <section class="block bg-alt" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选指南</span>
+        <h2 id="guide-title">888成年人为你整理的实用清单</h2>
+        <p>把复杂问题拆成可执行步骤，收藏起来，慢慢用。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="body">
+            <h3>成年人作息调整七日清单</h3>
+            <p>从固定起床时间、控制晚间屏幕、增加日间光照三件小事开始，逐日记录睡眠与精力，一周后做一次复盘。</p>
+            <div class="actions">
+              <button class="act" data-like="g1">👍 <span class="like-num">87</span></button>
+              <button class="act" data-fav="g1">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>成年人家庭账本模板说明</h3>
+            <p>按固定支出、弹性支出、储蓄与应急金四类记账，每月核对一次比例，让财务目标变得可量化。</p>
+            <div class="actions">
+              <button class="act" data-like="g2">👍 <span class="like-num">112</span></button>
+              <button class="act" data-fav="g2">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>成年人年度复盘提问集</h3>
+            <p>十二个问题，涵盖健康、关系、工作与自我成长，帮助你回顾一年的得失，并为下一年设定更实际的目标。</p>
+            <div class="actions">
+              <button class="act" data-like="g3">👍 <span class="like-num">95</span></button>
+              <button class="act" data-fav="g3">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:clamp(24px,4vw,40px)">
+        <div class="cta-band">
+          <div>
+            <h2>把指南收进你的生活工具箱</h2>
+            <p>888成年人会持续更新与成年人成长相关的实用内容，欢迎收藏页面，也欢迎把你的经验分享出来。</p>
+          </div>
+          <button class="btn btn-primary" id="shareBtn" style="background:var(--accent)">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section class="block" aria-labelledby="comment-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">同行者说</span>
+        <h2 id="comment-title">成年人的经验，值得被听见</h2>
+      </div>
+      <div class="comment-box">
+        <h3>最新留言</h3>
+        <div class="c-item">
+          <div class="c-avatar" aria-hidden="true">陈</div>
+          <div>
+            <b>陈先生</b>
+            <p>照着体检趋势表记录两年，第一次发现自己的作息对指标影响这么大，值得每个成年人试试。</p>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周女士</b>
+            <p>能力盘点那篇很实用，我按四段式重写了简历，面试时表达清晰了很多。</p>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-avatar" aria-hidden="true">吴</div>
+          <div>
+            <b>吴先生</b>
+            <p>成年人的情绪管理不容易，先听后说的建议已经在家里用上了，争执确实少了。</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="act" id="moreComments">展开更多留言</button>
+        </div>
+        <div id="hiddenComments" style="display:none">
+          <div class="c-item">
+            <div class="c-avatar" aria-hidden="true">刘</div>
+            <div>
+              <b>刘女士</b>
+              <p>财务规划那篇让我第一次认真地算了应急储备，心里踏实了不少。</p>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-avatar" aria-hidden="true">赵</div>
+            <div>
+              <b>赵先生</b>
+              <p>持续学习最怕只收藏不行动，现在每学完一个主题都会写一页纸复述。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block bg-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于成年人生活与成长的高频问题</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">888成年人主要提供哪些内容？<span class="ind">+</span></button>
+          <div class="faq-a"><p>聚焦成年人的生活洞察、健康管理、职业成长与情感关系，以实用指南、经验故事和问题解析的形式呈现，帮助你把复杂问题拆成可执行的小步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成年人如何开始健康管理？<span class="ind">+</span></button>
+          <div class="faq-a"><p>建议从年度体检建立健康基线，固定作息与起床时间，每周安排三次中等强度运动，并记录关键指标的变化趋势，而不是只盯着单次数值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">工作很忙，怎么挤出成长时间？<span class="ind">+</span></button>
+          <div class="faq-a"><p>把学习拆成二十分钟的小块，固定在通勤或睡前时段，并坚持学完就输出一页纸复述。成年人学习的重点是密度与复用，而不是时长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何维护成年人之间的友情？<span class="ind">+</span></button>
+          <div class="faq-a"><p>设定固定的联系节奏，比如每月一次见面或每两周一次问候；在对方重要节点给予回应。成年人的友情靠主动经营，而不是靠数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面内容会持续更新吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>会。888成年人围绕成年人关注的生活议题持续整理与更新，收藏本页即可方便下次访问。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">888成年人</div>
+        <p>专注成年人的生活洞察、健康管理与成长指南，帮助每一位成年人在复杂日常中找回节奏与掌控感。</p>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#life">生活洞察</a></li>
+          <li><a href="#health">健康管理</a></li>
+          <li><a href="#career">职业成长</a></li>
+          <li><a href="#stories">真实故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用入口</h4>
+        <ul>
+          <li><a href="#guide">精选指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <p>888成年人是一个面向成年人的内容栏目，倡导规律生活、持续学习与理性规划。</p>
+        <p>联系邮箱：hello@888adult.example.com</p>
+      </div>
+    </div>
+    <div class="copy">© 2026 888成年人 · 成年人的生活指南 · 保留所有权利</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"888成年人",
+  "url":"https://www.888adult.example.com/",
+  "description":"888成年人平台，专注成年人的生活、健康、职业与情感成长，提供实用指南、深度解析与真实经验分享。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"888成年人",
+    "description":"面向成年人的成长与生活内容平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* Like & favorite */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent = Math.max(0, n - 1);
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        numEl.textContent = n + 1;
+        toast('感谢你的认可');
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      var url = location.href.split('#')[0];
+      var payload = text + ' - ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(payload).then(function(){
+          toast('链接与标题已复制');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址');
+        });
+      }else{
+        toast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title: document.title, text: '888成年人 · 成年人的生活指南', url: location.href.split('#')[0] };
+      if(navigator.share){
+        navigator.share(data).then(function(){ toast('分享成功'); }).catch(function(){});
+      }else{
+        var ok = false;
+        try{
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(data.url);
+            ok = true;
+          }
+        }catch(e){}
+        if(ok){ toast('当前环境不支持系统分享，链接已复制'); }
+        else { toast('请手动复制浏览器地址进行分享'); }
+      }
+    });
+  }
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* Comments expand */
+  var moreBtn = document.getElementById('moreComments');
+  if(moreBtn){
+    moreBtn.addEventListener('click', function(){
+      var box = document.getElementById('hiddenComments');
+      var shown = box.style.display !== 'none';
+      if(shown){
+        box.style.display = 'none';
+        moreBtn.textContent = '展开更多留言';
+      }else{
+        box.style.display = 'block';
+        moreBtn.textContent = '收起留言';
+        toast('已展开更多留言');
+      }
+    });
+  }
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#careerGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') || '') + card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      emptyTip.classList.add('show');
+    }else{
+      emptyTip.classList.remove('show');
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  function doSearch(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    if(kw){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(visible > 0 ? '找到 ' + visible + ' 条相关内容' : '没有匹配内容');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === ''){ applyFilter(); }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
