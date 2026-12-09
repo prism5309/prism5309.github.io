@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇tv传媒视频_蘑菇tv传媒视频官方内容平台_蘑菇tv传媒视频创作者社区</title>
+<meta name="description" content="蘑菇tv传媒视频官方品牌站，聚焦短视频内容创作、影视传媒出品与创作者社区，提供蘑菇tv传媒视频节目资讯、作品精选与合作入口。">
+<meta name="keywords" content="蘑菇tv传媒视频,蘑菇tv传媒视频官网,蘑菇tv传媒视频平台,短视频传媒,影视内容创作">
+<link rel="canonical" href="https://www.mushroomtv-media.example.com/">
+<meta property="og:title" content="蘑菇tv传媒视频_官方内容与创作者社区">
+<meta property="og:description" content="蘑菇tv传媒视频，专注短视频内容创作与影视传媒出品的品牌官方平台。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6a3ff2;
+  --brand-2:#9b6bff;
+  --brand-deep:#3b1e8f;
+  --accent:#00c2a8;
+  --ink:#1b1730;
+  --ink-2:#4b4569;
+  --line:#e4e0f3;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --warm:#ff7a59;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,32,140,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,244,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:50% 50% 50% 12px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(106,63,242,.35);
+  flex:0 0 auto;
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem}
+.nav-links a{
+  font-size:.95rem;color:var(--ink-2);position:relative;padding:.25rem 0;
+  transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand);border-radius:2px;transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-deep)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;padding:.55rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 8px 20px rgba(106,63,242,.28);transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover,.nav-cta:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(106,63,242,.36)}
+.burger{
+  display:none;width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--brand-deep);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--brand-deep);
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(155,107,255,.20),transparent 60%),
+    radial-gradient(700px 380px at 92% 10%,rgba(0,194,168,.16),transparent 62%),
+    linear-gradient(180deg,#fbfaff,var(--bg));
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .9rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:0 4px 14px rgba(58,32,140,.06);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);
+  line-height:1.28;letter-spacing:-.5px;margin:1rem 0 .9rem;
+  color:var(--brand-deep);
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(106,63,242,.30)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(106,63,242,.38)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:-.5px}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+  transform:rotate(-1.2deg);
+}
+.hero-visual .frame img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:0 14px 32px rgba(58,32,140,.16);font-size:.82rem;font-weight:600;
+  display:flex;align-items:center;gap:.55rem;color:var(--brand-deep);
+}
+.float-card.one{bottom:6%;left:-4%;animation:float 5s ease-in-out infinite}
+.float-card.two{top:5%;right:-3%;animation:float 6.5s ease-in-out infinite .6s}
+.float-card i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ---------- section base ---------- */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-tag{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand);margin-bottom:.6rem;display:block;
+}
+h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.35;color:var(--brand-deep);letter-spacing:-.3px}
+h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:.5rem}
+.sec-head p{color:var(--ink-2);margin-top:.7rem;font-size:.98rem}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+  margin-bottom:1.8rem;
+}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.86rem;color:var(--ink-2);transition:all .2s;font-weight:500;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(106,63,242,.28)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;background:none;font-size:.88rem;width:11rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9a94b3}
+.search-box button{
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.8rem;
+}
+.no-result{color:var(--ink-2);font-size:.92rem;padding:1rem 0}
+
+/* ---------- works grid ---------- */
+.works-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.5rem;
+}
+.work-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(58,32,140,.04);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.work-card:hover,.work-card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d9d0ff;
+}
+.thumb{position:relative;overflow:hidden}
+.thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;width:100%}
+.work-card:hover .thumb img{transform:scale(1.05)}
+.thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,23,48,.72);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1rem;margin:0;line-height:1.5}
+.work-body p{font-size:.86rem;color:var(--ink-2);flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#8b85a8}
+.actions{display:flex;gap:.5rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;font-size:.8rem;
+  padding:.3rem .6rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);transition:all .2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand-2);color:var(--brand-deep)}
+.icon-btn.liked{background:#f2ecff;border-color:var(--brand-2);color:var(--brand-deep);font-weight:600}
+.icon-btn.saved{background:#e6fbf7;border-color:var(--accent);color:#067f70;font-weight:600}
+
+/* ---------- about / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.5rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.prose p{color:var(--ink-2);margin-bottom:.9rem;font-size:.97rem}
+.mini-list{display:grid;gap:.75rem;margin-top:1.2rem}
+.mini-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+}
+.mini-list b{color:var(--brand-deep)}
+.check{
+  flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-size:.65rem;margin-top:.15rem;
+}
+
+/* ---------- features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ic{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(106,63,242,.12),rgba(0,194,168,.14));
+  font-size:1.25rem;margin-bottom:.9rem;
+}
+.feature p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- news / timeline ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.25rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand-2);transform:translateX(4px)}
+.news-item time{
+  font-size:.82rem;color:var(--brand);font-weight:700;
+  letter-spacing:.5px;
+}
+.news-item h3{font-size:.98rem;margin-bottom:.15rem}
+.news-item p{font-size:.85rem;color:var(--ink-2)}
+.news-item .arrow{color:var(--brand-2);font-size:1.1rem}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.25rem;font-size:.97rem;font-weight:600;color:var(--brand-deep);
+  text-align:left;transition:background .2s;
+}
+.faq-q:hover,.faq-q:focus-visible{background:#faf8ff}
+.faq-q .sign{transition:transform .3s;color:var(--brand);font-size:1.15rem;line-height:1}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.25rem 1.15rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#4b23c9);
+  border-radius:26px;padding:clamp(2rem,5vw,3.4rem);
+  color:#fff;display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+  box-shadow:0 24px 50px rgba(58,32,140,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.82);margin-top:.6rem;font-size:.95rem;max-width:32rem}
+.cta-band .btn{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.cta-band .btn:hover{transform:translateY(-2px)}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:#161029;color:#c5bfe0;padding:3rem 0 1.5rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand p{font-size:.87rem;color:#9d97bc;max-width:22rem}
+.foot-col h4{color:#fff;font-size:.92rem;margin-bottom:.9rem;font-weight:600}
+.foot-col a{display:block;font-size:.86rem;color:#9d97bc;padding:.28rem 0;transition:color .2s}
+.foot-col a:hover,.foot-col a:focus-visible{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#817b9f;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;font-size:.86rem;padding:.65rem 1.2rem;
+  border-radius:999px;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(106,63,242,.4);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:150;font-size:1.05rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-visual .frame{transform:none;max-width:560px;margin:0 auto}
+  .float-card.one{left:0}
+  .float-card.two{right:0}
+  .split{grid-template-columns:1fr}
+  .split img{max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 20px 40px rgba(58,32,140,.10);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{width:100%;padding:.85rem 6vw;border-top:1px solid var(--line);font-size:.95rem}
+  .nav-links a::after{display:none}
+  .burger{display:flex}
+  .nav-cta{display:none}
+  .search-box{margin-left:0;width:100%;order:9}
+  .search-box input{width:100%}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .news-item .arrow{display:none}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .hero-stats{gap:1.4rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+@media (max-width:520px){
+  .foot-grid{grid-template-columns:1fr}
+  .float-card{font-size:.74rem;padding:.55rem .7rem}
+  .works-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="蘑菇tv传媒视频 首页">
+      <span class="dot" aria-hidden="true">蘑</span>
+      蘑菇tv传媒视频
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works">精选内容</a></li>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#capacity">创作能力</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a href="#join" class="nav-cta">加入创作计划</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>蘑菇tv传媒视频 · 官方内容平台</span>
+        <h1 id="hero-title">让每一段画面，都成为<em>蘑菇tv传媒视频</em>的好故事</h1>
+        <p class="lead">蘑菇tv传媒视频专注短视频内容创作、影视传媒出品与创作者成长社区。我们以稳定的更新节奏、清晰的内容分层和专业的制作流程，把生活里的真实瞬间，打磨成值得反复观看的画面。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览精选作品</a>
+          <a href="#join" class="btn btn-ghost">了解合作方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>累计出品视频</span></div>
+          <div><strong>86</strong><span>签约创作团队</span></div>
+          <div><strong>4.8 亿</strong><span>全网播放量</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="蘑菇tv传媒视频的制作现场，摄影机与灯光设备正在布置拍摄场景" loading="eager" width="900" height="675">
+        </div>
+        <div class="float-card one"><i aria-hidden="true"></i>本周更新 12 部</div>
+        <div class="float-card two"><i aria-hidden="true"></i>创作者在线 320+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2 id="works-title">蘑菇tv传媒视频精选内容</h2>
+        <p>按题材筛选，看看蘑菇tv传媒视频近期出品的不同内容方向。每一条内容都经过选题评估、拍摄执行与后期复核，力求在有限时长里讲清楚一件事。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市纪录</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="culture">文化访谈</button>
+        <button class="chip" data-filter="tech">影像技术</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">搜索蘑菇tv传媒视频内容</label>
+          <input type="search" id="searchInput" placeholder="搜索作品或关键词">
+          <button id="searchBtn" aria-label="执行搜索">🔍</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-cat="city" data-title="城市清晨的第一班地铁">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=80" alt="城市清晨地铁站台，蘑菇tv传媒视频城市纪录系列拍摄场景" loading="lazy" width="600" height="375">
+            <span class="tag">城市纪录</span>
+          </div>
+          <div class="work-body">
+            <h3>城市清晨的第一班地铁</h3>
+            <p>跟拍通勤者的清晨两小时，用镜头记录一座城市苏醒的节奏与秩序。</p>
+            <div class="work-meta">
+              <span>12.6 万播放</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="3286" aria-pressed="false">♡ <span>3.2k</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="life" data-title="一人食的周末晚餐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=600&q=80" alt="厨房台面上的食材与餐盘，蘑菇tv传媒视频生活方式短片画面" loading="lazy" width="600" height="375">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="work-body">
+            <h3>一人食的周末晚餐</h3>
+            <p>三十分钟做一顿安静的晚饭，把生活的重量放进一只白瓷盘里。</p>
+            <div class="work-meta">
+              <span>9.3 万播放</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="2415" aria-pressed="false">♡ <span>2.4k</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="culture" data-title="老手艺人的第十二把椅子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=80" alt="木工坊内手工制作椅子的过程，蘑菇tv传媒视频文化访谈系列" loading="lazy" width="600" height="375">
+            <span class="tag">文化访谈</span>
+          </div>
+          <div class="work-body">
+            <h3>老手艺人的第十二把椅子</h3>
+            <p>镜头走进木工坊，听一位手艺师傅讲述他坚持三十年的榫卯做法。</p>
+            <div class="work-meta">
+              <span>18.1 万播放</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="5012" aria-pressed="false">♡ <span>5.0k</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="tech" data-title="小团队如何拍出电影感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80" alt="摄影机与镜头器材特写，蘑菇tv传媒视频影像技术分享" loading="lazy" width="600" height="375">
+            <span class="tag">影像技术</span>
+          </div>
+          <div class="work-body">
+            <h3>小团队如何拍出电影感</h3>
+            <p>从布光到运镜，拆解蘑菇tv传媒视频在小成本条件下的画面营造方法。</p>
+            <div class="work-meta">
+              <span>15.4 万播放</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="4120" aria-pressed="false">♡ <span>4.1k</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="city" data-title="雨夜里还在营业的修表铺">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=80" alt="夜晚街边小店的灯光，蘑菇tv传媒视频城市纪录短片取景" loading="lazy" width="600" height="375">
+            <span class="tag">城市纪录</span>
+          </div>
+          <div class="work-body">
+            <h3>雨夜里还在营业的修表铺</h3>
+            <p>一块停了十年的表，被一位老修表匠重新听见了走时的声音。</p>
+            <div class="work-meta">
+              <span>7.8 万播放</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="1998" aria-pressed="false">♡ <span>2.0k</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="life" data-title="把阳台改成一间小书房">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="阳台改造后的小书房，蘑菇tv传媒视频生活方式内容场景" loading="lazy" width="600" height="375">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="work-body">
+            <h3>把阳台改成一间小书房</h3>
+            <p>三平方米的空间改造记录，关于光线、收纳和一个安静的角落。</p>
+            <div class="work-meta">
+              <span>11.2 万播放</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="3021" aria-pressed="false">♡ <span>3.0k</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的蘑菇tv传媒视频内容，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div class="prose">
+        <span class="sec-tag">About Brand</span>
+        <h2 id="about-title">蘑菇tv传媒视频是一个怎样的内容品牌</h2>
+        <p>蘑菇tv传媒视频起步于一支热爱影像的小团队。我们相信，短视频不只是信息的快速传递，也可以是一段被认真对待的叙事。因此在选题阶段，我们更愿意花时间去找那些具备细节、能够被普通人理解的故事。</p>
+        <p>在内容生产上，蘑菇tv传媒视频采用编导负责制：从选题提案、脚本打磨、现场拍摄到后期调色与声音设计，每个环节都有明确的复核标准。我们不追求极限的更新速度，而是保持稳定的节奏，让每一条内容都具有可复用的制作经验。</p>
+        <ul class="mini-list">
+          <li><span class="check" aria-hidden="true">✓</span><span><b>内容分层：</b>城市纪录、生活方式、文化访谈、影像技术四条内容线并行推进，覆盖不同观看需求。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>制作标准：</b>统一的分镜模板与色彩规范，让蘑菇tv传媒视频的作品具备稳定的视觉识别度。</span></li>
+          <li><span class="check" aria-hidden="true">✓</span><span><b>创作者友好：</b>与独立创作者共享拍摄经验与选题库，让好的想法有被拍出来的机会。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="蘑菇tv传媒视频创作团队围坐讨论分镜脚本的工作场景" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPACITY -->
+  <section id="capacity" aria-labelledby="capacity-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Our Capability</span>
+        <h2 id="capacity-title">蘑菇tv传媒视频的四项核心能力</h2>
+        <p>从策划到发布，我们围绕内容全链路建立能力模块，让每一部视频都具备清晰的完成度。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ic" aria-hidden="true">🎬</div>
+          <h3>选题策划</h3>
+          <p>建立选题库与评分机制，从社会观察、生活细节到人物故事，筛选出具备画面表现力的方向，让内容从第一步就站稳。</p>
+        </article>
+        <article class="feature">
+          <div class="ic" aria-hidden="true">📷</div>
+          <h3>影像制作</h3>
+          <p>覆盖拍摄执行、灯光设计、收音与后期剪辑，蘑菇tv传媒视频以标准化流程保障画面与声音的一致质感。</p>
+        </article>
+        <article class="feature">
+          <div class="ic" aria-hidden="true">📡</div>
+          <h3>多端分发</h3>
+          <p>根据平台特性调整时长、封面与标题表达，让同一部作品在不同终端都获得恰当的观看体验。</p>
+        </article>
+        <article class="feature">
+          <div class="ic" aria-hidden="true">🌱</div>
+          <h3>创作者共建</h3>
+          <p>开放选题交流与拍摄支持，蘑菇tv传媒视频希望与更多独立创作者一起，把真实的生活故事讲完整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Updates</span>
+        <h2 id="news-title">蘑菇tv传媒视频近期动态</h2>
+        <p>内容更新计划、创作活动与幕后记录，都会在这里持续同步。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <time datetime="2026-11-28">11 / 28</time>
+          <div>
+            <h3>城市纪录第三季启动拍摄</h3>
+            <p>新一季将镜头对准清晨与深夜两类城市时段，记录那些不常被注意到的日常劳动者。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-19">11 / 19</time>
+          <div>
+            <h3>影像技术专栏更新：低成本布光方案</h3>
+            <p>分享一组仅使用两盏灯完成室内人物拍摄的布光思路，适合小团队与独立创作者参考。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-08">11 / 08</time>
+          <div>
+            <h3>创作者开放日顺利举行</h3>
+            <p>本次开放日围绕脚本结构与镜头语言展开交流，共有四十余位创作者到场参与讨论。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-10-30">10 / 30</time>
+          <div>
+            <h3>文化访谈系列完成年度更新</h3>
+            <p>本年度文化访谈共推出十二期，聚焦手工艺、旧书修复与传统饮食等多个领域。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于蘑菇tv传媒视频的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇tv传媒视频主要做哪些类型的内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前主要围绕城市纪录、生活方式、文化访谈与影像技术四条内容线展开。每条内容线都有独立的选题标准与拍摄规范，方便观众快速找到自己感兴趣的方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向蘑菇tv传媒视频提交选题或作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的合作入口提交作品简介与样片链接。我们会在收到后进行初步评估，并通过邮件回复是否进入下一步沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人创作者可以参与合作吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。蘑菇tv传媒视频长期欢迎独立创作者参与选题共建与联合拍摄，不限团队规模，重点评估的是选题完成度与叙事清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品更新频率是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规更新节奏为每周两至三条，专题系列会集中在固定周期推出。具体排期会在动态资讯中提前公布，便于观众安排观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">和蘑菇tv传媒视频一起，把故事拍出来</h2>
+          <p>无论你是有拍摄想法的独立创作者，还是有内容合作需求的品牌方，都欢迎与我们取得联系。让好内容被更多人看见。</p>
+        </div>
+        <a href="#top" class="btn" id="joinBtn">提交合作意向</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true">蘑</span>蘑菇tv传媒视频</div>
+        <p>蘑菇tv传媒视频，专注短视频内容创作与影视传媒出品，以稳定的制作标准与真实的生活叙事，持续输出值得观看的影像内容。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <a href="#works">精选内容</a>
+        <a href="#about">品牌介绍</a>
+        <a href="#capacity">创作能力</a>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div class="foot-col">
+        <h4>内容方向</h4>
+        <a href="#works">城市纪录</a>
+        <a href="#works">生活方式</a>
+        <a href="#works">文化访谈</a>
+        <a href="#works">影像技术</a>
+      </div>
+      <div class="foot-col">
+        <h4>联系我们</h4>
+        <a href="#join">合作咨询</a>
+        <a href="#join">创作者投稿</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蘑菇tv传媒视频 · 保留所有权利</span>
+      <span>内容创作 · 影像出品 · 创作者社区</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇tv传媒视频",
+  "alternateName": "蘑菇tv传媒视频官方内容平台",
+  "url": "https://www.mushroomtv-media.example.com/",
+  "description": "蘑菇tv传媒视频是专注短视频内容创作、影视传媒出品与创作者社区的品牌官方平台。",
+  "foundingDate": "2019",
+  "knowsAbout": ["短视频创作", "影视传媒", "城市纪录", "文化访谈", "影像技术"],
+  "sameAs": [
+    "https://www.mushroomtv-media.example.com/works",
+    "https://www.mushroomtv-media.example.com/about"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇tv传媒视频",
+  "url": "https://www.mushroomtv-media.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mushroomtv-media.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible > 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已筛选：' + searchInput.value.trim() : '已显示全部内容');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var n = liked ? base + 1 : base;
+      var span = btn.querySelector('span');
+      span.textContent = (n / 1000).toFixed(1) + 'k';
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked) showToast('感谢点赞，已记录你的喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 合作入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('合作邮箱：partner@mushroomtv-media.example.com');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
